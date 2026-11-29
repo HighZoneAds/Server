@@ -11,5 +11,12 @@
   "banner": true,
   "interstitial": true,
   "native": true,
-  "rewarded": true
+  "rewarded": true,
+  "adUnitIds": {
+    "appOpen": "a6dadda63982c233",
+    "banner": "b06f703ae950a691",
+    "interstitial": "50c06541d1e6d67d",
+    "native": "4bbb5e346a7f658e",
+    "rewarded": "7bb41b8173ff8caf"
+  }
 }
