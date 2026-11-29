@@ -2,15 +2,15 @@
   "version": 1,
   "adsEnabled": true,
   "appOpen": {
-    "enabled": true,
-    "firstLaunch": true,
-    "coldStart": true,
-    "foregroundReturn": true,
+    "enabled": false,
+    "firstLaunch": false,
+    "coldStart": false,
+    "foregroundReturn": false,
     "graceSeconds": 10
   },
-  "banner": true,
-  "interstitial": true,
-  "native": true,
+  "banner": false,
+  "interstitial": false,
+  "native": false,
   "rewarded": true,
   "adUnitIds": {
     "appOpen": "a6dadda63982c233",
