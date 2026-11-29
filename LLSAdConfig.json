@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "adsEnabled": true,
+  "appOpen": {
+    "enabled": true,
+    "firstLaunch": true,
+    "coldStart": true,
+    "foregroundReturn": true,
+    "graceSeconds": 10
+  },
+  "banner": true,
+  "interstitial": true,
+  "native": true,
+  "rewarded": true
+}
