@@ -1,0 +1,24 @@
+{
+  "isAdsEnabled": true,
+  "allowBanners": true,
+  "showTopBanner": true,
+  "showBottomBanner": false,
+  "allowRewarded": true,
+  "allowInterstitials": true,
+  "allowInterstitial2": true,
+  "allowInterstitial3": true,
+  "interstitialCooldownSeconds": 5,
+  "allowTimerAd": false,
+  "allowAppOpen": false,
+  "allowRewardedInterstitials": false,
+  "allowMrecAds": false,
+  "max": {
+    "adUnitIds": {
+      "androidBanner": "5006c7660f5bc347",
+      "androidRewarded": "d0eceebf888f64c9",
+      "androidInterstitial": "7226e9989d6deae8",
+      "androidInterstitial2": "315b21c2f4341a9d",
+      "androidInterstitial3": "9c9be2c17cdd80c6"
+    }
+  }
+}
