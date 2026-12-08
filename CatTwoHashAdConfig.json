@@ -72,7 +72,7 @@
     "bottomBannerPosition": 2,
     "useAdaptiveForTopBanner": false,
     "useAdaptiveForBottomBanner": false,
-    "allowMrecAds": true,
+    "allowMrecAds": false,
     "mrecAdPosition": 4,
     "mediatedIds": {
         "androidAppOpen": "",
