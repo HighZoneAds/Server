@@ -31,14 +31,14 @@
         "bannerRefreshSeconds": 10,
         "mrecRefreshSeconds": 10
     },
-    "isAdsEnabled": false,
+    "isAdsEnabled": true,
     "useTestAds": false,
     "allowTimerAd": true,
-    "timerAdIntervalSeconds": 30.0,
+    "timerAdIntervalSeconds": 60.0,
     "allowInterstitials": true,
     "allowInterstitial2": true,
     "allowInterstitial3": true,
-    "interstitialCooldownSeconds": 1.0,
+    "interstitialCooldownSeconds": 30,
     "interstitialPlacements": {
         "catModeSelected": true,
         "obbyModeReentered": true,
